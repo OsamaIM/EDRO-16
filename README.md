@@ -1,7 +1,9 @@
 # EDRO-16: Design of a Low-Cost Humanoid Robot for STEM Education in Resource-Constrained Classrooms
 
 <p align="center">
-  <img src="https://via.placeholder.com/1200x500.png?text=EDRO-16+Humanoid+Robot+Platform" alt="EDRO-16 Project Banner" width="100%">
+  <img src="Prototype.jpeg" alt="EDRO-16 Humanoid Robot Prototype" width="100%">
+  <br>
+  <b>Prototype</b>
 </p>
 
 <p align="center">
