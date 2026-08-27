@@ -36,16 +36,7 @@ To observe the physical kinematics configurations, bipedal translation runs, and
 
 ## 🛠️ System Architecture
 
-### 1. Kinematics & Degrees of Freedom (DoF) Allocation
-EDRO-16 distributes its 16 servo actuators across 5 major biological joints to optimize structural equilibrium and spatial maneuvering flexibility:
-
-| Body Region | DoF per Unit | Quantity | Total DoF | Implemented Articulations |
-| :--- | :---: | :---: | :---: | :--- |
-| **Head** | 1 | 1 | **1** | Neck Pan Axis |
-| **Arms** | 3 | 2 | **6** | Shoulder Pitch, Shoulder Roll, Elbow Flexion |
-| **Legs** | 4 | 2 | **8** | Hip Roll, Hip Pitch, Knee Pitch, Ankle Pitch |
-| **Waist** | 1 | 1 | **1** | Core Torso Rotation |
-| **Total** | — | — | **16** | **Full-Body Synchronized Motion** |
+44
 
 ### 2. Electronics Stack Setup
 * **Microcontroller Unit:** ESP32-WROOM SoC (Dual-Core Xtensa LX6 processor working at 240 MHz, featuring native 2.4GHz Wi-Fi/BLE network handling).
@@ -123,3 +114,4 @@ If you reference or build upon this research, please cite our conference paper:
   location={Bangladesh},
   year={2026}
 }
+
