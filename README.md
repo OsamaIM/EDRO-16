@@ -84,9 +84,40 @@ The embedded codebase is constructed natively inside **Visual Studio Code** usin
 1. Install [Visual Studio Code](https://code.visualstudio.com/).
 2. Launch the Extensions interface (`Ctrl+Shift+X`), search for **PlatformIO IDE**, and trigger initialization.
 
-### Compilation & Flash Deployment
+<br/>
 
-1. **Clone Local Repository:**
-   ```bash
-   git clone [https://github.com/OsamaIM/EDRO-16.git](https://github.com/OsamaIM/EDRO-16.git)
-   cd EDRO-16
+## 👥 Development Team
+
+This research and engineering project was developed by:
+
+| Name | Institution | Email |
+| :--- | :--- | :--- |
+| **Tanbir Hossain** | Shanghai University of Engineering Science | [027123136@sues.edu.cn](mailto:027123136@sues.edu.cn) |
+| **A. A. M. Muzahid** | Shanghai University of Engineering Science | [muzahid@sues.edu.cn](mailto:muzahid@sues.edu.cn) |
+| **Md Rasheduzzaman** | Shanghai University of Engineering Science | [027123134@sues.edu.cn](mailto:027123134@sues.edu.cn) |
+| **Osama Ibn Mahfuz** | Shanghai University of Engineering Science | [027123109@sues.edu.cn](mailto:027123109@sues.edu.cn) |
+| **Wang Jiadian** | Shanghai University of Engineering Science | [028123089@sues.edu.cn](mailto:028123089@sues.edu.cn) |
+| **Md Awsaf Iqbal Chowdhury** | Daffodil International University | [awsaf50-066@diu.edu.bd](mailto:awsaf50-066@diu.edu.bd) |
+| **Tafhimul Islam** | Noakhali Science and Technology University | [tafhimul1116@student.nstu.edu.bd](mailto:tafhimul1116@student.nstu.edu.bd) |
+
+<br/>
+
+<br/>
+
+## Citation
+
+If you reference or build upon this research, please cite our conference paper:
+
+> **Design of a Low-Cost Humanoid Robot for STEM Education in Resource-Constrained Classrooms**  
+> *Tanbir Hossain, A. A. M. Muzahid, Md Awsaf Iqbal Chowdhury, Md Rasheduzzaman, Osama Ibn Mahfuz, Wang Jiadian, and Tafhimul Islam*  
+> **IEEE RAAICON 2026** — IEEE International Conference on Robotics, Automation, Artificial-Intelligence and Internet-of-Things 2026  
+> 📍 *Bangladesh*
+
+```bibtex
+@inproceedings{hossain2026edro16,
+  title={Design of a Low-Cost Humanoid Robot for STEM Education in Resource-Constrained Classrooms},
+  author={Hossain, Tanbir and Muzahid, A. A. M. and Chowdhury, Md Awsaf Iqbal and Rasheduzzaman, Md and Mahfuz, Osama Ibn and Jiadian, Wang and Islam, Tafhimul},
+  booktitle={2026 IEEE International Conference on Robotics, Automation, Artificial-Intelligence and Internet-of-Things (RAAICON)},
+  location={Bangladesh},
+  year={2026}
+}
