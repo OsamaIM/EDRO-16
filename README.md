@@ -4,7 +4,7 @@
 
 <p align="center">
   <!-- Replace assets/original-prototype.jpg with the original full-robot photograph from the existing README. The supplied asset is a single walking-trial frame from the manuscript. -->
-  <img src="assets/original-prototype.jpg" width="400" alt="Physical EDRO-16 humanoid robot prototype" />
+  <img src="Prototype.jpeg" width="400" alt="Physical EDRO-16 humanoid robot prototype" />
 </p>
 
 <p align="center">
@@ -78,7 +78,7 @@ The project bridges the gap between inexpensive introductory robotics kits and s
 ### Electrical Architecture
 
 <div align="center">
-  <img src="assets/circuit-architecture.jpg" width="700" alt="Electrical architecture of EDRO-16 showing ESP32, PCA9685, servos, power supply and IR sensor" />
+  <img src="circuit-architecture.jpg" width="700" alt="Electrical architecture of EDRO-16 showing ESP32, PCA9685, servos, power supply and IR sensor" />
   <p><em>Electrical architecture reported in Figure 3 of the manuscript.</em></p>
 </div>
 
@@ -88,7 +88,7 @@ The project bridges the gap between inexpensive introductory robotics kits and s
 ### System Operation & Control Flow
 
 <div align="center">
-  <img src="assets/flowchart.jpg" width="590" alt="EDRO-16 control flow: initialization, IR-triggered interaction, Wi-Fi commands, and walking mode" />
+  <img src="flowchart.jpg" width="590" alt="EDRO-16 control flow: initialization, IR-triggered interaction, Wi-Fi commands, and walking mode" />
   <p><em>System operation and control flow (Figure 1).</em></p>
 </div>
 
@@ -111,7 +111,7 @@ The ESP32 initializes the PWM driver, proximity sensor and Wi-Fi interface. The 
 The SolidWorks assembly was iteratively designed for articulation, static balance, manufacturability and repairability. The PLA structure uses a reported 0.2 mm layer height, 20% infill and ±0.2 mm joint-interface tolerance. Modular subassemblies support repair without complete disassembly.
 
 <div align="center">
-  <img src="assets/Prototype.jpg" width="720" alt="Annotated SolidWorks assembly of EDRO-16 showing the joint configuration and structural components" />
+  <img src="Prototype.jpg" width="720" alt="Annotated SolidWorks assembly of EDRO-16 showing the joint configuration and structural components" />
   <p><em>SolidWorks assembly model and mechanical configuration (Figure 2 of the manuscript).</em></p>
 </div>
 
