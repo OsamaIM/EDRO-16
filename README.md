@@ -7,7 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="https://youtube.com/playlist?list=PLQrHOmw8Q7Ug&si=Uitsfv6Wf2Tod0b9"><img src="https://img.shields.io/badge/YouTube-Playlist-red?style=for-the-badge&logo=youtube" alt="YouTube Playlist"></a>
+  <a href="https://youtube.com/playlist?list=PLQrHOmw8Q7Ug&si=Uitsfv6Wf2Tod0b9">
+    <img src="https://img.shields.io/badge/YouTube-Playlist-red?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Playlist">
+  </a>
+  <a href="https://b23.tv/2bloCQD">
+    <img src="https://img.shields.io/badge/Bilibili-Video_Demo-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili Video Demo">
+  </a>
 </p>
 
 ---
