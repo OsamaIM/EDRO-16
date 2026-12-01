@@ -4,7 +4,7 @@
 
 <p align="center">
   <!-- Replace assets/original-prototype.jpg with the original full-robot photograph from the existing README. The supplied asset is a single walking-trial frame from the manuscript. -->
-  <img src="Prototype.jpeg" width="400" alt="Physical EDRO-16 humanoid robot prototype" />
+  <img src="Prototype(Original image).jpeg" width="400" alt="Physical EDRO-16 humanoid robot prototype" />
 </p>
 
 <p align="center">
@@ -111,7 +111,7 @@ The ESP32 initializes the PWM driver, proximity sensor and Wi-Fi interface. The 
 The SolidWorks assembly was iteratively designed for articulation, static balance, manufacturability and repairability. The PLA structure uses a reported 0.2 mm layer height, 20% infill and ±0.2 mm joint-interface tolerance. Modular subassemblies support repair without complete disassembly.
 
 <div align="center">
-  <img src="Prototype.jpg" width="720" alt="Annotated SolidWorks assembly of EDRO-16 showing the joint configuration and structural components" />
+  <img src="Prototype(Diagram).jpg" width="720" alt="Annotated SolidWorks assembly of EDRO-16 showing the joint configuration and structural components" />
   <p><em>SolidWorks assembly model and mechanical configuration (Figure 2 of the manuscript).</em></p>
 </div>
 
